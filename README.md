@@ -1,4 +1,4 @@
-# Personal Notes RAG (Beginner Starter)
+# Personal Notes RAG 
 
 A clean, beginner-friendly **Retrieval-Augmented Generation (RAG)** project built in pure Python with zero required third-party installs. Drop your `.md` or `.txt` notes into `notes/`, index them into vectors, and ask questions with source citations.
 
