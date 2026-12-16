@@ -1,0 +1,4 @@
+# No external packages are required to run in local mode (Python 3.10+ stdlib only).
+# Optional upgrades if you later want dense neural embeddings:
+# sentence-transformers>=3.0.0
+# chromadb>=0.5.0
