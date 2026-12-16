@@ -1,5 +1,3 @@
-"""CLI entrypoint for the beginner personal notes RAG assistant."""
-
 import argparse
 from pathlib import Path
 
