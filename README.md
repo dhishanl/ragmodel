@@ -31,7 +31,7 @@ Rebuild the index after adding or editing files in `notes/`:
 python3 rag.py --rebuild
 ```
 
-## Using an LLM Backend (Optional)
+## Using an LLM Backend 
 
 Copy `.env.example` or export an environment variable, then run with `--provider auto` (default) or choose explicitly:
 
